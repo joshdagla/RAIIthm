@@ -32,9 +32,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-```
-
-```
+Make sure to include the audio directory besides the compiled binary
 
 ## License
 
