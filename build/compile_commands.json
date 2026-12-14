@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/joshd/Projects/RAIIthm/build",
+  "command": "/usr/bin/c++ -DCOMPONENT_BUILD -isystem /usr/include/opus -std=gnu++20 -Wall -Wextra -o CMakeFiles/raiithm.dir/src/main.cpp.o -c /home/joshd/Projects/RAIIthm/src/main.cpp",
+  "file": "/home/joshd/Projects/RAIIthm/src/main.cpp",
+  "output": "/home/joshd/Projects/RAIIthm/build/CMakeFiles/raiithm.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/joshd/Projects/RAIIthm/build",
+  "command": "/usr/bin/c++ -DCOMPONENT_BUILD -isystem /usr/include/opus -std=gnu++20 -Wall -Wextra -o CMakeFiles/raiithm.dir/src/audioFile.cpp.o -c /home/joshd/Projects/RAIIthm/src/audioFile.cpp",
+  "file": "/home/joshd/Projects/RAIIthm/src/audioFile.cpp",
+  "output": "/home/joshd/Projects/RAIIthm/build/CMakeFiles/raiithm.dir/src/audioFile.cpp.o"
+},
+{
+  "directory": "/home/joshd/Projects/RAIIthm/build",
+  "command": "/usr/bin/c++ -DCOMPONENT_BUILD -isystem /usr/include/opus -std=gnu++20 -Wall -Wextra -o CMakeFiles/raiithm.dir/src/sound.cpp.o -c /home/joshd/Projects/RAIIthm/src/sound.cpp",
+  "file": "/home/joshd/Projects/RAIIthm/src/sound.cpp",
+  "output": "/home/joshd/Projects/RAIIthm/build/CMakeFiles/raiithm.dir/src/sound.cpp.o"
+}
+]

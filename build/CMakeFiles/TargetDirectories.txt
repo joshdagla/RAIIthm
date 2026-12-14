@@ -1,0 +1,3 @@
+/home/joshd/Projects/RAIIthm/build/CMakeFiles/raiithm.dir
+/home/joshd/Projects/RAIIthm/build/CMakeFiles/edit_cache.dir
+/home/joshd/Projects/RAIIthm/build/CMakeFiles/rebuild_cache.dir
